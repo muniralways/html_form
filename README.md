@@ -1,6 +1,6 @@
 # 📝 HTML Forms Template
 
-![Project Banner](img/banner.png)
+![Project Banner](banner.png)
 
 ![HTML5](https://img.shields.io/badge/HTML-5-orange?logo=html5)
 ![CSS3](https://img.shields.io/badge/CSS-3-blue?logo=css3)
